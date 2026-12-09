@@ -105,7 +105,6 @@ attr_before('不用等遺產分割</div>', '<div class="check"', C("c1"))
 attr_before('不用全員同意</div>', '<div class="check"', C("c2"))
 attr_before('直接給指定的人</div>', '<div class="check"', C("c3"))
 
-attr_on('<div class="lawnote">', S("law"))
 attr_on('<p class="law-key">', C("key"))
 attr_on('<div class="law-col yes">', C("yes"))
 attr_on('<div class="law-col no">', C("no"))
