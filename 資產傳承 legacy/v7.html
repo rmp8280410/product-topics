@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>您想留給家人的一切，真的是資產還是負擔？</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BVVB2KGCTF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BVVB2KGCTF');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF7F0;
+  --paper-2:#F3EEE3;
+  --card:#FFFFFF;
+  --ink:#292521;
+  --ink-soft:#4B443C;
+  --muted:#6F6860;
+  --brass:#85682F;
+  --brass-light:#C6A86D;
+  --brass-bg:#F6F0E2;
+  --seal:#A8402A;
+  --seal-bg:#FBEDE8;
+  --jade:#316B52;
+  --jade-bg:#EBF4EF;
+  --line:rgba(41,37,33,.13);
+  --line-strong:rgba(41,37,33,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans TC",sans-serif;font-size:17px;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,.serif{font-family:"Noto Serif TC",serif}
+svg{display:block}
+
+.progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--brass),var(--brass-light));width:0%;z-index:999;transition:width .1s linear}
+
+.wrap{max-width:960px;margin:0 auto;padding:0 7vw}
+section{position:relative}
+
+/* ══ HERO ══ */
+.hero{min-height:92svh;display:flex;align-items:center;padding:14vh 0 10vh;
+  background:linear-gradient(170deg,var(--brass-bg) 0%,var(--paper) 58%)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:52px;align-items:center}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:34px}}
+.hero-rule{width:58px;height:3px;background:var(--brass);margin-bottom:26px;
+  opacity:0;transform:scaleX(0);transform-origin:left;transition:opacity .6s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.hero-rule.in{opacity:1;transform:scaleX(1)}
+.eyebrow{font-size:.86rem;letter-spacing:.28em;color:var(--brass);font-weight:700;margin-bottom:22px;
+  opacity:0;transform:translateY(10px);transition:opacity .7s ease,transform .7s ease}
+.eyebrow.in{opacity:1;transform:translateY(0)}
+h1.hero-h{font-size:clamp(2rem,5.4vw,3.4rem);font-weight:700;line-height:1.5;letter-spacing:.01em;
+  opacity:0;transform:translateY(22px);transition:opacity .9s ease .1s,transform .9s ease .1s}
+h1.hero-h.in{opacity:1;transform:translateY(0)}
+h1.hero-h em{font-style:normal;color:var(--seal)}
+.hero-sub{margin-top:26px;font-size:1.08rem;line-height:2;color:var(--ink-soft);max-width:30em;
+  opacity:0;transform:translateY(18px);transition:opacity .9s ease .25s,transform .9s ease .25s}
+.hero-sub.in{opacity:1;transform:translateY(0)}
+.hero-art{color:var(--brass-light);opacity:0;transform:translateY(20px) scale(.96);
+  transition:opacity 1s ease .3s,transform 1s ease .3s}
+.hero-art.in{opacity:1;transform:translateY(0) scale(1)}
+.hero-art svg{width:100%;max-width:330px;margin:0 auto;height:auto}
+
+/* ══ 過場 + 流程圖 ══ */
+.bridge{padding:13vh 0 11vh}
+.bridge-text{font-family:"Noto Serif TC",serif;font-size:clamp(1.3rem,3.3vw,2rem);font-weight:500;line-height:1.9;max-width:21em;
+  opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.bridge-text.in{opacity:1;transform:translateY(0)}
+.bridge-text b{color:var(--seal);font-weight:700}
+
+.flow{display:flex;align-items:stretch;gap:12px;margin-top:46px;flex-wrap:nowrap;
+  opacity:0;transform:translateY(20px);transition:opacity .8s ease .15s,transform .8s ease .15s}
+.flow.in{opacity:1;transform:translateY(0)}
+@media(max-width:760px){.flow{flex-direction:column;gap:10px}}
+.flow-item{flex:1;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:22px 14px;text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.flow-item svg{width:38px;height:38px;color:var(--brass)}
+.flow-item .fi-cap{font-size:.78rem;letter-spacing:.14em;color:var(--muted);font-weight:700}
+.flow-item .fi-name{font-family:"Noto Serif TC",serif;font-size:1.12rem;font-weight:900;line-height:1.4}
+.flow-item.gate{background:var(--seal-bg);border-color:rgba(168,64,42,.32)}
+.flow-item.gate svg{color:var(--seal)}
+.flow-item.gate .fi-cap{color:var(--seal)}
+.flow-item.gate .fi-name{color:var(--seal)}
+.flow-arrow{display:flex;align-items:center;justify-content:center;color:var(--line-strong);font-size:1.4rem;flex-shrink:0;font-weight:700}
+@media(max-width:760px){.flow-arrow{transform:rotate(90deg);padding:2px 0}}
+
+/* ══ 關卡 ══ */
+.gate{padding:11vh 0}
+.gate.alt{background:var(--paper-2)}
+.gate-head{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.gate-head.in{opacity:1;transform:translateY(0)}
+.gate-step{display:inline-block;font-size:.82rem;letter-spacing:.22em;font-weight:700;color:var(--seal);
+  background:var(--seal-bg);border:1px solid rgba(168,64,42,.3);border-radius:999px;padding:7px 17px;margin-bottom:18px}
+.gate-boss{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.gate-boss svg{width:clamp(40px,8vw,58px);height:clamp(40px,8vw,58px);color:var(--seal);flex-shrink:0}
+.gate-boss span{font-family:"Noto Serif TC",serif;font-size:clamp(2.3rem,7.5vw,3.8rem);font-weight:900;
+  line-height:1.1;color:var(--seal);letter-spacing:.02em}
+.gate-title{font-size:clamp(1.35rem,3.4vw,2rem);font-weight:700;line-height:1.5;color:var(--ink)}
+.gate-lead{margin-top:18px;font-size:1.06rem;line-height:2.05;color:var(--ink-soft);max-width:34em;
+  opacity:0;transform:translateY(16px);transition:opacity .7s ease .1s,transform .7s ease .1s}
+.gate-lead.in{opacity:1;transform:translateY(0)}
+
+.block{margin-top:46px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:36px 32px;
+  box-shadow:0 2px 16px rgba(41,37,33,.045);
+  opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.block.in{opacity:1;transform:translateY(0)}
+@media(max-width:600px){.block{padding:26px 21px;border-radius:14px}}
+.block-tag{display:inline-block;font-size:.76rem;letter-spacing:.14em;font-weight:700;color:var(--seal);
+  border:1px solid rgba(168,64,42,.34);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+.block h3{font-size:1.28rem;font-weight:700;line-height:1.6;margin-bottom:16px}
+.block p{font-size:1.04rem;line-height:2.05;color:var(--ink-soft)}
+.block p + p{margin-top:15px}
+.block .hl{color:var(--ink);font-weight:700;background:linear-gradient(transparent 62%,rgba(198,168,109,.42) 62%)}
+
+/* 資產凍結 */
+.assets{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 6px}
+.asset{flex:1 1 100px;text-align:center;padding:18px 10px 15px;border:1.5px solid var(--line);border-radius:12px;
+  background:var(--brass-bg);font-size:.95rem;font-weight:700;color:var(--ink);
+  display:flex;flex-direction:column;align-items:center;gap:9px;
+  transition:filter .7s ease,opacity .7s ease,border-color .7s ease,background .7s ease}
+.asset svg{width:28px;height:28px;color:var(--brass)}
+.assets.frozen .asset{filter:grayscale(1);opacity:.45;background:#F0EEEB;border-color:var(--line)}
+.freeze-stamp{margin-top:22px;display:inline-flex;align-items:center;gap:9px;
+  border:2.5px solid var(--seal);color:var(--seal);border-radius:9px;padding:9px 18px;background:var(--seal-bg);
+  font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.05rem;letter-spacing:.2em;
+  opacity:0;transform:rotate(-6deg) scale(1.25);transition:opacity .5s ease,transform .5s cubic-bezier(.3,1.4,.5,1)}
+.freeze-stamp.in{opacity:1;transform:rotate(-4deg) scale(1)}
+
+/* 抵繳：房子價值被砍到三分之一 */
+.valuecut{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin:30px 0 6px}
+@media(max-width:640px){.valuecut{grid-template-columns:1fr;gap:24px}}
+.vc-stage svg{width:100%;max-width:280px;margin:0 auto;height:auto}
+.vc-fill{transform-box:fill-box;transform-origin:bottom;transform:scaleY(1);
+  transition:transform 1.5s cubic-bezier(.22,1,.36,1)}
+.valuecut.cut .vc-fill{transform:scaleY(.315)}
+.vc-cut{opacity:0;transition:opacity .5s ease .9s}
+.valuecut.cut .vc-cut{opacity:1}
+.vc-info{display:flex;flex-direction:column;gap:14px}
+.vc-item{display:flex;flex-direction:column;gap:4px}
+.vc-cap{font-size:.97rem;color:var(--muted)}
+.vc-num{font-family:"Noto Serif TC",serif;font-size:clamp(1.7rem,4.6vw,2.3rem);font-weight:900;color:var(--brass);line-height:1.2}
+.vc-item.cut .vc-num{color:var(--seal)}
+.vc-drop{font-size:.88rem;letter-spacing:.1em;color:var(--muted);display:flex;align-items:center;gap:10px}
+.vc-drop::before{content:"↓";font-size:1.2rem;color:var(--seal);font-weight:700}
+.vc-badge{align-self:flex-start;margin-top:6px;font-size:.86rem;font-weight:700;color:var(--seal);
+  background:var(--seal-bg);border:1px solid rgba(168,64,42,.3);border-radius:999px;padding:6px 15px}
+.bar-note{margin-top:24px;padding:18px 20px;background:var(--seal-bg);border-left:3px solid var(--seal);border-radius:0 10px 10px 0;
+  font-size:1rem;line-height:1.95;color:var(--ink)}
+
+/* 兩種官司 */
+.suits{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:26px 0 4px}
+@media(max-width:640px){.suits{grid-template-columns:1fr}}
+.suit{background:var(--seal-bg);border:1px solid rgba(168,64,42,.26);border-radius:13px;padding:24px 22px}
+.suit svg{width:34px;height:34px;color:var(--seal);margin-bottom:14px}
+.suit h4{font-size:1.08rem;font-weight:700;margin-bottom:10px;line-height:1.5;color:var(--ink)}
+.suit p{font-size:.95rem;line-height:1.9;color:var(--ink-soft)}
+.suit-time{display:inline-flex;align-items:center;gap:8px;margin-top:15px;font-size:.86rem;font-weight:700;color:var(--seal);
+  background:var(--card);border:1px solid rgba(168,64,42,.3);border-radius:999px;padding:7px 15px}
+.suit-time svg{width:15px;height:15px;margin:0;flex-shrink:0}
+
+/* 共同持有：房子切四份 */
+.house-split{display:flex;justify-content:center;margin:28px 0 10px}
+.house-split svg{width:100%;max-width:320px;height:auto}
+.locks{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.lock{flex:1 1 128px;display:flex;align-items:center;justify-content:center;gap:9px;padding:16px 14px;
+  background:var(--seal-bg);border:1px solid rgba(168,64,42,.24);border-radius:11px;
+  font-size:1rem;font-weight:700;color:var(--seal)}
+.lock svg{width:19px;height:19px;flex-shrink:0}
+
+/* ══ 樞紐句 ══ */
+.pivot{padding:15vh 0;text-align:center;background:var(--brass-bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pivot-text{font-family:"Noto Serif TC",serif;font-size:clamp(1.5rem,4.2vw,2.5rem);font-weight:700;line-height:1.8;max-width:18em;margin:0 auto;
+  opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform .9s ease}
+.pivot-text.in{opacity:1;transform:translateY(0)}
+.pivot-text b{color:var(--brass);border-bottom:3px solid var(--brass-light);padding-bottom:3px}
+
+/* ══ 解法 ══ */
+.solve{padding:12vh 0 13vh}
+.solve .gate-step{color:var(--jade);background:var(--jade-bg);border-color:rgba(49,107,82,.32)}
+.solve .gate-boss svg{color:var(--jade)}
+.solve .gate-boss span{color:var(--jade)}
+
+/* 繞道圖 */
+.bypass{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px;
+  box-shadow:0 2px 16px rgba(41,37,33,.045);
+  opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.bypass.in{opacity:1;transform:translateY(0)}
+@media(max-width:600px){.bypass{padding:24px 18px}}
+.bypass-row{display:flex;align-items:center;gap:11px;padding:17px 0}
+.bypass-row + .bypass-row{border-top:1px dashed var(--line)}
+.bp-start{flex-shrink:0;width:84px;text-align:center;font-size:.86rem;font-weight:700;line-height:1.5}
+.bp-start svg{width:32px;height:32px;margin:0 auto 6px}
+.bp-path{flex:1;display:flex;align-items:center;gap:7px;min-width:0}
+.bp-step{flex:1;text-align:center;font-size:.83rem;font-weight:700;padding:11px 5px;border-radius:9px;line-height:1.4;min-width:0}
+.bp-end{flex-shrink:0;width:74px;text-align:center;font-size:.86rem;font-weight:700;line-height:1.5}
+.bp-end svg{width:30px;height:30px;margin:0 auto 6px}
+.bypass-row.blocked .bp-start{color:var(--muted)}
+.bypass-row.blocked .bp-start svg{color:var(--muted)}
+.bypass-row.blocked .bp-step{background:var(--seal-bg);color:var(--seal);border:1px solid rgba(168,64,42,.26)}
+.bypass-row.blocked .bp-end{color:var(--muted)}
+.bypass-row.blocked .bp-end svg{color:var(--muted)}
+.bypass-row.direct .bp-start{color:var(--jade)}
+.bypass-row.direct .bp-start svg{color:var(--jade)}
+.bypass-row.direct .bp-step{background:var(--jade-bg);color:var(--jade);border:1px solid rgba(49,107,82,.28)}
+.bypass-row.direct .bp-end{color:var(--jade)}
+.bypass-row.direct .bp-end svg{color:var(--jade)}
+.bp-arrow{flex-shrink:0;color:var(--line-strong);font-weight:700;font-size:.95rem}
+@media(max-width:620px){
+  .bypass-row{flex-direction:column;align-items:stretch;gap:9px;text-align:center}
+  .bp-start,.bp-end{width:auto}
+  .bp-start svg,.bp-end svg{display:inline-block;vertical-align:middle;margin:0 7px 0 0;width:24px;height:24px}
+  .bp-path{flex-direction:column;gap:7px}
+  .bp-arrow{transform:rotate(90deg)}
+}
+.bypass-cap{margin-top:20px;font-size:.95rem;line-height:1.9;color:var(--muted);text-align:center}
+
+.solve-card{margin-top:26px;background:var(--jade-bg);border:1px solid rgba(49,107,82,.26);border-radius:18px;padding:34px 30px;
+  opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.solve-card.in{opacity:1;transform:translateY(0)}
+@media(max-width:600px){.solve-card{padding:26px 21px}}
+.solve-card h3{font-size:1.26rem;font-weight:700;line-height:1.6;margin-bottom:16px}
+.solve-card p{font-size:1.04rem;line-height:2.05;color:var(--ink-soft)}
+.solve-card .hl{color:var(--jade);font-weight:700}
+
+.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:30px}
+@media(max-width:680px){.uses{grid-template-columns:1fr}}
+.use{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 22px;text-align:center;
+  opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.use.in{opacity:1;transform:translateY(0)}
+.use svg{width:38px;height:38px;color:var(--jade);margin:0 auto 14px}
+.use h4{font-size:1.1rem;font-weight:700;margin-bottom:10px;line-height:1.5}
+.use p{font-size:.95rem;line-height:1.9;color:var(--muted)}
+
+.lawnote{margin-top:24px;background:var(--card);border:1px solid rgba(49,107,82,.24);border-radius:13px;padding:24px 26px}
+@media(max-width:600px){.lawnote{padding:20px 18px}}
+.law-tag{display:inline-block;font-size:.76rem;letter-spacing:.16em;font-weight:700;color:var(--jade);
+  background:var(--jade-bg);border:1px solid rgba(49,107,82,.28);border-radius:999px;padding:5px 14px;margin-bottom:14px}
+.law-title{font-family:"Noto Serif TC",serif;font-size:1.06rem;font-weight:900;color:var(--ink);margin-bottom:12px}
+.law-quote{font-size:.96rem;line-height:1.95;color:var(--muted);padding-left:16px;
+  border-left:3px solid rgba(49,107,82,.32);margin-bottom:15px}
+.law-why{font-size:1rem;line-height:1.95;color:var(--ink-soft)}
+.law-why b{color:var(--jade);font-weight:700}
+
+.caveat{margin-top:24px;padding:22px 24px;border:1px solid rgba(168,64,42,.3);border-radius:13px;background:var(--seal-bg);
+  font-size:.97rem;line-height:1.95;color:var(--ink-soft)}
+@media(max-width:600px){.caveat{padding:19px 18px}}
+.caveat b{display:block;color:var(--seal);font-size:1.05rem;margin-bottom:10px;font-weight:700}
+
+/* ══ 槓桿 ══ */
+.lever{padding:12vh 0;background:var(--paper-2)}
+.lever .gate-step{color:var(--brass);background:var(--brass-bg);border-color:rgba(133,104,47,.32)}
+.lever .gate-boss svg{color:var(--brass)}
+.lever .gate-boss span{color:var(--brass)}
+.lever-bars{margin-top:42px;display:flex;flex-direction:column;gap:28px}
+.lever-row{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.lever-row.in{opacity:1;transform:translateY(0)}
+.lever-cap{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:11px}
+.lever-cap span{font-size:1rem;color:var(--ink-soft)}
+.lever-cap b{font-family:"Noto Serif TC",serif;font-size:clamp(1.35rem,3.6vw,1.9rem);font-weight:900;white-space:nowrap}
+.lever-row.goal b{color:var(--jade)}
+.lever-row.cost b{color:var(--brass)}
+.lever-track{height:26px;background:var(--card);border-radius:13px;overflow:hidden;border:1px solid var(--line)}
+.lever-fill{height:100%;width:0;border-radius:13px;transition:width 1.4s cubic-bezier(.22,1,.36,1)}
+.lever-row.goal .lever-fill{background:linear-gradient(90deg,#2A5C46,var(--jade))}
+.lever-row.cost .lever-fill{background:linear-gradient(90deg,var(--brass),var(--brass-light))}
+.lever-note{margin-top:32px;font-size:1.05rem;line-height:2.05;color:var(--ink-soft);max-width:35em}
+.lever-note b{color:var(--ink);font-weight:700}
+
+/* ══ CTA ══ */
+.closing{padding:13vh 0 15vh}
+.closing h2{font-size:clamp(1.6rem,4.2vw,2.4rem);font-weight:700;line-height:1.65;max-width:17em;
+  opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.closing h2.in{opacity:1;transform:translateY(0)}
+.closing p{margin-top:22px;font-size:1.06rem;line-height:2.05;color:var(--ink-soft);max-width:33em;
+  opacity:0;transform:translateY(18px);transition:opacity .8s ease .1s,transform .8s ease .1s}
+.closing p.in{opacity:1;transform:translateY(0)}
+.btn{display:inline-flex;align-items:center;gap:13px;margin-top:38px;background:var(--brass);color:#fff;
+  padding:19px 40px;border-radius:10px;text-decoration:none;font-weight:700;font-size:1.06rem;letter-spacing:.03em;
+  box-shadow:0 6px 20px rgba(133,104,47,.24);
+  transition:background .3s ease,transform .3s ease;opacity:0;transform:translateY(16px)}
+.btn.in{opacity:1;transform:translateY(0);transition:opacity .8s ease .2s,transform .8s ease .2s,background .3s ease}
+.btn:hover{background:#6B5326;transform:translateY(-2px)}
+.btn::after{content:"→"}
+.fine{margin-top:36px;font-size:.84rem;line-height:1.9;color:var(--muted);max-width:40em}
+
+/* ══ MODAL ══ */
+.modal-overlay{position:fixed;inset:0;background:rgba(41,37,33,.55);display:none;align-items:center;justify-content:center;z-index:1000;padding:24px}
+.modal-overlay.open{display:flex}
+.modal-box{background:var(--card);border:1px solid var(--line);border-radius:18px;max-width:460px;width:100%;padding:40px 32px;
+  position:relative;text-align:center;box-shadow:0 24px 60px rgba(41,37,33,.22);
+  transform:scale(.95);opacity:0;transition:transform .3s ease,opacity .3s ease}
+.modal-overlay.open .modal-box{transform:scale(1);opacity:1}
+.modal-close{position:absolute;top:15px;right:15px;width:34px;height:34px;border-radius:50%;background:var(--paper-2);border:none;
+  font-size:1.05rem;color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.modal-close:hover{background:var(--brass-bg)}
+.modal-box h3{font-size:1.2rem;font-weight:700;line-height:1.7;color:var(--ink)}
+
+
+/* ══ 精簡版新增元件 ══ */
+p.big-line{font-family:"Noto Serif TC",serif;font-size:clamp(1.45rem,4.4vw,2.1rem);font-weight:900;line-height:1.5;color:var(--ink);margin-top:26px}
+p.big-line em{font-style:normal;color:var(--seal)}
+p.big-line.jade{color:var(--jade)}
+p.one-line{margin-top:6px;font-size:1.12rem;font-weight:700;color:var(--ink)}
+p.one-line b{color:var(--seal)}
+
+/* 帳單照走 */
+.bills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bill{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 10px;
+  border:1.5px solid rgba(168,64,42,.3);border-radius:12px;background:var(--seal-bg);text-align:center}
+.bill svg{width:28px;height:28px;color:var(--seal);margin-bottom:2px}
+.bill span{font-size:.95rem;color:var(--ink-soft);font-weight:700}
+.bill b{font-family:"Noto Serif TC",serif;font-size:1.25rem;font-weight:900;color:var(--seal)}
+
+.bar-note.big{font-family:"Noto Serif TC",serif;font-size:clamp(1.3rem,3.8vw,1.8rem);font-weight:900;line-height:1.5}
+.block p.vc-fine{margin-top:12px;font-size:.84rem;line-height:1.8;color:var(--muted)}
+.bar-note.big em{font-style:normal;color:var(--seal)}
+
+/* 共同持有的摩擦 */
+.frictions{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:14px}
+@media(max-width:640px){.frictions{grid-template-columns:1fr}}
+.friction{display:flex;align-items:center;gap:12px;padding:16px 18px;border:1.5px dashed rgba(168,64,42,.4);border-radius:11px;
+  font-weight:700;color:var(--ink);font-size:1.02rem;line-height:1.6}
+.friction svg{width:26px;height:26px;color:var(--seal);flex-shrink:0}
+
+/* 房地合一稅橫條 */
+.taxbars{margin:26px 0 6px;display:flex;flex-direction:column;gap:20px}
+.tb-cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px;font-size:1rem;color:var(--ink);font-weight:700}
+.tb-cap small{font-size:.85rem;color:var(--muted);font-weight:500}
+.tb-track{position:relative;height:36px;border-radius:10px;background:var(--paper-2);overflow:hidden;border:1px solid var(--line)}
+.tb-sale{height:100%;width:0;background:linear-gradient(90deg,var(--brass),var(--brass-light));transition:width 1.3s cubic-bezier(.22,1,.36,1)}
+.tb-cost{position:absolute;left:0;top:0;height:100%;width:0;background:#B4ACA1;z-index:1;transition:width 1.1s cubic-bezier(.22,1,.36,1) .5s}
+.tb-gain{position:absolute;top:0;right:0;bottom:0;left:28%;display:flex;align-items:center;justify-content:center;
+  background:repeating-linear-gradient(135deg,rgba(168,64,42,.14) 0 8px,rgba(168,64,42,.26) 8px 16px);
+  color:var(--seal);font-weight:900;font-size:.95rem;opacity:0;transition:opacity .6s ease 1.4s}
+.taxbars.go .tb-sale{width:100%}
+.taxbars.go .tb-cost{width:28%}
+.taxbars.go .tb-gain{opacity:1}
+.tb-why{display:flex;align-items:center;gap:10px;padding:14px 18px;background:var(--brass-bg);border-radius:11px;
+  font-size:1rem;font-weight:700;color:var(--ink);line-height:1.6}
+.tb-why svg{width:22px;height:22px;color:var(--brass);flex-shrink:0}
+
+/* 官司卡上的一句話 */
+.suit .suit-say{font-family:"Noto Serif TC",serif;font-size:1.22rem;font-weight:900;color:var(--ink);line-height:1.6}
+
+/* 繞道圖時間標籤 */
+.bp-time{flex-shrink:0;font-size:.8rem;font-weight:700;border-radius:999px;padding:5px 11px;white-space:nowrap;background:var(--card)}
+.bypass-row.blocked .bp-time{color:var(--seal);border:1px solid rgba(168,64,42,.35)}
+.bypass-row.direct .bp-time{color:var(--jade);border:1px solid rgba(49,107,82,.35)}
+@media(max-width:620px){.bp-time{align-self:center}}
+
+/* 打勾格 */
+.checks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+@media(max-width:680px){.checks{grid-template-columns:1fr}}
+.check{display:flex;align-items:center;gap:10px;padding:15px 14px;background:var(--card);border:1px solid rgba(49,107,82,.26);
+  border-radius:11px;font-weight:700;color:var(--ink);font-size:1rem}
+.check svg{width:20px;height:20px;color:var(--jade);flex-shrink:0}
+
+/* 法源 */
+p.law-key{font-family:"Noto Serif TC",serif;font-size:clamp(1.2rem,3.4vw,1.5rem);font-weight:900;color:var(--ink);margin-bottom:14px}
+p.law-key b{color:var(--jade)}
+.law-raw{margin-bottom:16px}
+.law-raw summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:700;color:var(--jade);
+  padding:6px 14px;border:1px solid rgba(49,107,82,.3);border-radius:999px;list-style:none}
+.law-raw summary::-webkit-details-marker{display:none}
+.law-raw summary::after{content:"＋"}
+.law-raw[open] summary::after{content:"－"}
+.law-raw .law-quote{margin:12px 0 0}
+.law-cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:600px){.law-cols{grid-template-columns:1fr}}
+.law-col{border-radius:11px;padding:15px 16px;font-size:.98rem;line-height:1.7;color:var(--ink-soft)}
+.law-col b{display:block;font-size:1.06rem;margin-bottom:4px}
+.law-col.yes{background:var(--jade-bg);border:1px solid rgba(49,107,82,.28)}
+.law-col.yes b{color:var(--jade)}
+.law-col.no{background:var(--seal-bg);border:1px solid rgba(168,64,42,.28)}
+.law-col.no b{color:var(--seal)}
+
+.use .use-plus{margin-top:10px;color:var(--jade);font-weight:700}
+.caveat b{display:flex;align-items:center;gap:8px}
+.caveat b svg{width:21px;height:21px;flex-shrink:0}
+.demo{font-style:normal;font-size:.72rem;color:var(--muted);border:1px solid var(--line-strong);border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+
+/* ══ 先用再傳 ══ */
+.reuse{padding:12vh 0;background:var(--jade-bg)}
+.reuse .gate-step{color:var(--jade);background:var(--card);border-color:rgba(49,107,82,.32)}
+.reuse .gate-boss svg,.reuse .gate-boss span{color:var(--jade)}
+.flow-item.good{border:2px solid rgba(49,107,82,.5)}
+.flow-item.good svg,.flow-item.good .fi-cap,.flow-item.good .fi-name{color:var(--jade)}
+.reuse-cards{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:26px}
+@media(max-width:680px){.reuse-cards{grid-template-columns:1fr}}
+.reuse-card{background:var(--card);border:1px solid rgba(49,107,82,.24);border-radius:16px;padding:28px 26px;
+  opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.reuse-card.in{opacity:1;transform:translateY(0)}
+.reuse-card b{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(1.6rem,4.6vw,2.2rem);font-weight:900;color:var(--jade);line-height:1.3;margin-bottom:12px}
+.reuse-card p{font-size:1.02rem;line-height:1.9;color:var(--ink-soft)}
+
+
+/* ══ 小C 語音 ══ */
+[data-seg]{cursor:pointer;outline:2px solid transparent;outline-offset:10px;border-radius:14px;transition:outline-color .3s ease}
+@media(hover:hover){[data-seg]:hover{outline-color:rgba(198,168,109,.45)}}
+[data-seg].speaking{outline-color:var(--brass-light)}
+[data-cue].cue-pending{opacity:.25!important}
+.freeze-stamp.cue-pending:not(.in){opacity:0!important}
+[data-cue].cue-now{box-shadow:0 0 0 3px rgba(198,168,109,.8);border-radius:12px}
+.taxbars.v-sale .tb-sale{width:100%}
+.taxbars.v-cost .tb-cost{width:28%;transition-delay:0s}
+.taxbars.v-gain .tb-gain{opacity:1;transition-delay:0s}
+.voice-bar{position:fixed;left:0;bottom:0;height:4px;width:0;z-index:998;
+  background:linear-gradient(90deg,var(--brass),var(--brass-light));opacity:0;transition:opacity .3s ease}
+.voice-bar.on{opacity:1}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="voice-bar" id="voiceBar"></div>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="hero-rule"></div>
+<p class="eyebrow">資產傳承與稅務規劃</p>
+<h1 data-seg="hero" class="hero-h">您想要留給家人的一切，<br>真的是資產還是<em>負擔</em>？</h1>
+<p data-seg="hero" class="hero-sub">怎麼安排，比累積多少更關鍵。</p>
+</div>
+<div data-seg="hero" class="hero-art">
+<svg viewBox="0 0 300 260" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M40 120 L150 40 L260 120" />
+  <path d="M62 104 V220 H238 V104" />
+  <path d="M40 220 H260" stroke-width="4"/>
+  <circle cx="120" cy="160" r="17"/>
+  <path d="M94 205 c0-17 12-27 26-27 s26 10 26 27"/>
+  <circle cx="180" cy="168" r="13"/>
+  <path d="M160 205 c0-13 9-21 20-21 s20 8 20 21"/>
+  <path d="M150 40 v-16" stroke-width="4"/>
+  <circle cx="150" cy="18" r="7" fill="currentColor" stroke="none"/>
+</svg>
+</div>
+</div>
+</section>
+
+<!-- ══ 過場 + 流程圖 ══ -->
+<section class="bridge">
+<div class="wrap">
+<p data-seg="bridge" class="bridge-text">您留下的每一樣東西，在真正到家人手上之前，<b>要先經過兩道關卡</b>。</p>
+
+<div data-seg="bridge" class="flow">
+<div data-cue="asset" class="flow-item">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20 L24 8 L42 20"/><path d="M11 18 V40 H37 V18"/><path d="M20 40 V29 H28 V40"/></svg>
+<div class="fi-cap">您的</div>
+<div class="fi-name">資產</div>
+</div>
+<div class="flow-arrow">→</div>
+<div data-cue="g1" class="flow-item gate">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 L24 8 L43 19"/><path d="M11 19 v18 M19 19 v18 M29 19 v18 M37 19 v18"/><path d="M6 40 h36"/></svg>
+<div class="fi-cap">第一關</div>
+<div class="fi-name">國稅局</div>
+</div>
+<div class="flow-arrow">→</div>
+<div data-cue="g2" class="flow-item gate">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 9 v31 M13 40 h22 M9 18 h30"/><path d="M9 18 L4 30 h10 z"/><path d="M39 18 L34 30 h10 z"/><circle cx="24" cy="9" r="2.5" fill="currentColor" stroke="none"/></svg>
+<div class="fi-cap">第二關</div>
+<div class="fi-name">民法與家人</div>
+</div>
+<div class="flow-arrow">→</div>
+<div data-cue="family" class="flow-item">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="6.5"/><circle cx="33" cy="19" r="5.5"/><path d="M6 40 c0-8 5-12 11-12 s11 4 11 12"/><path d="M27 40 c0-6.5 4-10 6-10 s9 3.5 9 10"/></svg>
+<div class="fi-cap">最後才到</div>
+<div class="fi-name">家人手上</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ══ 關卡一 ══ -->
+<section class="gate alt">
+<div class="wrap">
+<div data-seg="gate1" class="gate-head">
+<span class="gate-step">第 一 關</span>
+<div class="gate-boss">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 L24 8 L43 19"/><path d="M11 19 v18 M19 19 v18 M29 19 v18 M37 19 v18"/><path d="M6 40 h36"/></svg>
+<span>國稅局</span>
+</div>
+<h2 class="gate-title">錢還在，但家人動不了</h2>
+</div>
+
+<div data-seg="s1" class="block">
+<span class="block-tag">狀況一 · 資產凍結</span>
+<h3>人走的那一天，名下的東西同時停住</h3>
+<div data-cue="assets" class="assets" id="assetRow">
+<div class="asset"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="9" rx="10" ry="4"/><path d="M6 9 v7 c0 2.2 4.5 4 10 4 s10-1.8 10-4 V9"/><path d="M6 16 v7 c0 2.2 4.5 4 10 4 s10-1.8 10-4 v-7"/></svg>存款</div>
+<div class="asset"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 25 L13 16 L19 21 L27 9"/><path d="M27 9 h-6 M27 9 v6"/></svg>股票</div>
+<div class="asset"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14 L16 5 L28 14"/><path d="M7 12 V27 H25 V12"/><path d="M13 27 V19 H19 V27"/></svg>不動產</div>
+<div class="asset"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="22" height="16" rx="2"/><path d="M10 11 h12 M10 16 h8"/><circle cx="23" cy="25" r="4"/></svg>有價證券</div>
+<div class="asset"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 27 V6 h12 v21"/><path d="M19 27 V14 h7 v13"/><path d="M11 11 h4 M11 16 h4 M11 21 h4 M22 19 h1 M22 23 h1"/></svg>公司</div>
+</div>
+<div data-cue="freeze" class="freeze-stamp" id="freezeStamp">凍 結</div>
+<p class="big-line">帳戶停了，<em>帳單沒停</em></p>
+<div class="bills">
+<div data-cue="bill1" class="bill"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14 L16 5 L28 14"/><path d="M7 12 V27 H25 V12"/><path d="M13 27 V19 H19 V27"/></svg><span>房貸</span><b>照扣</b></div>
+<div data-cue="bill2" class="bill"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="4.5"/><circle cx="22" cy="12.5" r="3.8"/><path d="M4 27 c0-5.5 3.2-8.5 7-8.5 s7 3 7 8.5"/><path d="M18 27 c0-4.5 2.6-7 4-7 s6 2.5 6 7"/></svg><span>員工薪水</span><b>照發</b></div>
+<div data-cue="bill3" class="bill"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="22" height="16" rx="2"/><path d="M5 14 h22"/><path d="M10 20 h6"/></svg><span>廠商貨款</span><b>照付</b></div>
+</div>
+</div>
+
+<div data-seg="s2" class="block">
+<span class="block-tag">狀況二 · 沒有稅源</span>
+<h3>拿不出現金繳稅，就用資產去折抵</h3>
+<p data-cue="rule" class="one-line">折抵看<b>公告現值</b>，不看市價</p>
+<div class="valuecut" id="valueCut">
+<div class="vc-stage">
+<svg viewBox="0 0 260 215" aria-hidden="true">
+  <defs>
+    <clipPath id="vcClip"><path d="M16 96 L130 12 L244 96 V200 H16 Z"/></clipPath>
+    <linearGradient id="vcGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6A86D"/><stop offset="1" stop-color="#85682F"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#vcClip)">
+    <rect x="0" y="0" width="260" height="200" fill="#EFEBE1"/>
+    <rect class="vc-fill" x="0" y="0" width="260" height="200" fill="url(#vcGrad)"/>
+  </g>
+  <g fill="none" stroke="#85682F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 96 L130 12 L244 96"/>
+    <path d="M40 82 V200 H220 V82"/>
+    <path d="M16 200 H244" stroke-width="4"/>
+  </g>
+  <line class="vc-cut" x1="10" y1="137" x2="250" y2="137" stroke="#A8402A" stroke-width="2.8" stroke-dasharray="9 6" stroke-linecap="round"/>
+</svg>
+</div>
+<div class="vc-info">
+<div data-cue="market" class="vc-item">
+<span class="vc-cap">房子的市場行情<em class="demo">示意</em></span>
+<b class="vc-num">約 1,000 萬</b>
+</div>
+<div class="vc-drop">價值被重新認定</div>
+<div data-cue="cut" class="vc-item cut">
+<span class="vc-cap">拿去折抵時只被認列</span>
+<b class="vc-num">約 333 萬</b>
+<span class="vc-badge">可能只剩約三分之一</span>
+</div>
+</div>
+</div>
+<div data-cue="note" class="bar-note big">整間房抵繳給國稅局，可能只抵 <em>1/3</em></div>
+<p class="vc-fine">以公告現值約市價三分之一為例，實際比例依地段、屋齡而不同。</p>
+</div>
+</div>
+</section>
+
+<!-- ══ 關卡二 ══ -->
+<section class="gate">
+<div class="wrap">
+<div data-seg="gate2" class="gate-head">
+<span class="gate-step">第 二 關</span>
+<div class="gate-boss">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 9 v31 M13 40 h22 M9 18 h30"/><path d="M9 18 L4 30 h10 z"/><path d="M39 18 L34 30 h10 z"/><circle cx="24" cy="9" r="2.5" fill="currentColor" stroke="none"/></svg>
+<span>民法與家人</span>
+</div>
+<h2 class="gate-title">分得出去，但分不乾淨</h2>
+</div>
+<p data-seg="gate2" class="gate-lead">沒安排＝照人數分。最麻煩的是房子。</p>
+
+<div data-seg="s3" class="block">
+<span class="block-tag">狀況三 · 共同持有</span>
+<h3>一間房子，掛上好幾個名字</h3>
+<div data-cue="house" class="house-split">
+<svg viewBox="0 0 300 230" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g stroke="#A8402A" stroke-width="3.2">
+    <path d="M26 98 L150 16 L274 98"/>
+    <path d="M52 82 V206 H248 V82"/>
+    <path d="M26 206 H274" stroke-width="4"/>
+  </g>
+  <g stroke="#A8402A" stroke-width="2.4" stroke-dasharray="7 6" opacity=".85">
+    <path d="M150 82 V206"/>
+    <path d="M52 144 H248"/>
+  </g>
+  <g fill="#A8402A" stroke="none" font-family="'Noto Sans TC',sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="101" y="119">繼承人</text>
+    <text x="199" y="119">繼承人</text>
+    <text x="101" y="181">繼承人</text>
+    <text x="199" y="181">繼承人</text>
+  </g>
+</svg>
+</div>
+<p data-cue="vote" class="big-line">要<em>過半數</em>同意，才能處分</p>
+<div data-cue="locks" class="locks">
+<div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>不能賣</div>
+<div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>不能住</div>
+<div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>不能貸款</div>
+</div>
+<div class="frictions">
+<div data-cue="f1" class="friction"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 h15 v10 h-8 l-5 4 v-4 h-2 z"/><path d="M23 12 h5 v10 h-2 v4 l-5-4 h-6 v-2"/></svg>只要有人有不同想法，房子就卡住</div>
+<div data-cue="f2" class="friction"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="4.5"/><circle cx="22" cy="12.5" r="3.8"/><path d="M4 27 c0-5.5 3.2-8.5 7-8.5 s7 3 7 8.5"/><path d="M18 27 c0-4.5 2.6-7 4-7 s6 2.5 6 7"/></svg>最怕還有媳婦、女婿的建議</div>
+</div>
+<p data-cue="end" class="big-line">從傳承，變成<em>下一代的負擔</em></p>
+</div>
+
+<div data-seg="s4" class="block">
+<span class="block-tag">狀況四 · 賣掉也不輕鬆</span>
+<h3>就算全家都同意賣，稅還是重的</h3>
+<div class="taxbars" id="taxBars">
+<div data-cue="sale">
+<div class="tb-cap"><span>實際賣價</span></div>
+<div class="tb-track"><div class="tb-sale"></div></div>
+</div>
+<div data-cue="cost">
+<div class="tb-cap"><span>取得成本</span><small>以繼承時公告現值認定</small></div>
+<div class="tb-track"><div class="tb-cost"></div><div data-cue="gain" class="tb-gain">帳面獲利 → 課稅</div></div>
+</div>
+<div data-cue="cost" class="tb-why"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 v12"/><path d="M6 11 l6 6 6-6"/><path d="M5 20 h14"/></svg>不是自己買進，是繼承來的，取得成本瞬間被壓到最低</div>
+</div>
+<p data-cue="rate" class="big-line">房地合一稅，最高 <em>45%</em></p>
+</div>
+
+<div data-seg="s5" class="block">
+<span class="block-tag">狀況五 · 人性與參與者</span>
+<h3>寫了遺囑，也不代表就會照您的意思走</h3>
+<p data-cue="head" class="big-line" style="margin-top:4px">遺囑寫好，<em>官司才開始</em></p>
+<div class="suits">
+<div data-cue="s1" class="suit">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M9 5 h14 l8 8 v22 H9 Z"/>
+  <path d="M23 5 v8 h8"/>
+  <path d="M16.4 20.5 c0-2 1.6-3.5 3.6-3.5 s3.6 1.5 3.6 3.3 c0 1.7-1.1 2.3-2.2 3.1 -.9.6-1.4 1.3-1.4 2.3"/>
+  <circle cx="20" cy="30.2" r="1.3" fill="currentColor" stroke="none"/>
+</svg>
+<h4>爭遺囑真假的官司</h4>
+<p class="suit-say">「這不是他本人的意思」</p>
+<span class="suit-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 v5.5 l3.5 2.5"/></svg>可能纏訟好幾年</span>
+</div>
+<div data-cue="s2" class="suit">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+  <path d="M19 21 L19 8 A13 13 0 0 1 30.3 27.5 Z" transform="translate(3.5,-3)"/>
+  <path d="M19 21 L30.3 27.5 A13 13 0 1 1 19 8 Z"/>
+</svg>
+<h4>請求特留分的官司</h4>
+<p class="suit-say">「我分得太少」</p>
+<span class="suit-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 v5.5 l3.5 2.5"/></svg>可能纏訟好幾年</span>
+</div>
+</div>
+<p data-cue="end" class="big-line">寫了遺囑 <em>≠</em> 照您的意思走</p>
+</div>
+</div>
+</section>
+
+<!-- ══ 樞紐 ══ -->
+<section class="pivot">
+<div class="wrap">
+<p data-seg="pivot" class="pivot-text">您有沒有一筆<b>可以 100% 由自己決定</b>，<br>並且在身故後<b>依然不被凍結</b>的現金？</p>
+</div>
+</section>
+
+<!-- ══ 解法 ══ -->
+<section class="solve">
+<div class="wrap">
+<div data-seg="bypass" class="gate-head">
+<span class="gate-step">解 法</span>
+<div class="gate-boss">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5 L40 11 v13 c0 11-7.5 17.5-16 21 -8.5-3.5-16-10-16-21 V11 z"/><path d="M16 24 l6 6 10-11"/></svg>
+<span>指定受益人</span>
+</div>
+<h2 class="gate-title">一筆不用等的錢</h2>
+</div>
+<p data-seg="bypass" class="gate-lead">要同時解開這兩關，最直接的工具是保險的指定受益人設計。</p>
+
+<div data-seg="bypass" class="bypass">
+<div data-cue="r1" class="bypass-row blocked">
+<div class="bp-start">
+<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14 L16 5 L28 14"/><path d="M7 12 V27 H25 V12"/></svg>
+遺產
+</div>
+<div class="bp-path">
+<div class="bp-step">國稅局<br>凍結與課稅</div>
+<span class="bp-arrow">→</span>
+<div class="bp-step">民法<br>分配與持分</div>
+</div>
+<span class="bp-time">數月～數年</span>
+<span class="bp-arrow">→</span>
+<div class="bp-end">
+<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="4.5"/><circle cx="22" cy="12.5" r="3.8"/><path d="M4 27 c0-5.5 3.2-8.5 7-8.5 s7 3 7 8.5"/><path d="M18 27 c0-4.5 2.6-7 4-7 s6 2.5 6 7"/></svg>
+家人
+</div>
+</div>
+<div data-cue="r2" class="bypass-row direct">
+<div class="bp-start">
+<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4 L27 8 v9c0 7.5-5 11.8-11 14.2C10 28.8 5 24.5 5 17V8 z"/><path d="M11 16.5 l4 4 6.5-7.5"/></svg>
+保險金
+</div>
+<div class="bp-path">
+<div class="bp-step">走保險契約，備齊文件直接申請</div>
+</div>
+<span class="bp-time">不必等</span>
+<span class="bp-arrow">→</span>
+<div class="bp-end">
+<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="4.5"/><circle cx="22" cy="12.5" r="3.8"/><path d="M4 27 c0-5.5 3.2-8.5 7-8.5 s7 3 7 8.5"/><path d="M18 27 c0-4.5 2.6-7 4-7 s6 2.5 6 7"/></svg>
+家人
+</div>
+</div>
+</div>
+
+<div data-seg="solve" class="solve-card">
+<h3>為什麼這筆錢不會被卡住</h3>
+<p data-cue="big" class="big-line jade" style="margin-top:0">走契約，不走繼承</p>
+<div class="checks">
+<div data-cue="c1" class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 l4.5 4.5 L19 7"/></svg>不用等遺產分割</div>
+<div data-cue="c2" class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 l4.5 4.5 L19 7"/></svg>不用全員同意</div>
+<div data-cue="c3" class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 l4.5 4.5 L19 7"/></svg>直接給指定的人</div>
+</div>
+
+<div data-seg="law" class="lawnote">
+<span class="law-tag">法源依據</span>
+<div class="law-title">《遺產及贈與稅法》第 16 條第 9 款</div>
+<p data-cue="key" class="law-key">關鍵：「<b>所指定受益人</b>」</p>
+<details class="law-raw"><summary>法條原文</summary>
+<p class="law-quote">下列各款不計入遺產總額：⋯⋯九、約定於被繼承人死亡時，給付其所指定受益人之人壽保險金額、軍、公教人員、勞工或農民保險之保險金額及互助金。</p>
+</details>
+<div class="law-cols">
+<div data-cue="yes" class="law-col yes"><b>有指定</b>不計入遺產、不參與分配</div>
+<div data-cue="no" class="law-col no"><b>沒指定／受益人先走</b>回到遺產，兩關重走</div>
+</div>
+</div>
+</div>
+
+<div data-seg="uses" class="uses">
+<div data-cue="u1" class="use">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20 L24 8 L41 20"/><path d="M11 18 V40 H37 V18"/><path d="M19 40 V29 h10 v11"/></svg>
+<h4>撐住生活</h4>
+<p>資產解凍前，房貸學費不斷</p>
+</div>
+<div data-cue="u2" class="use">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="7" width="30" height="34" rx="3"/><path d="M16 17 h16 M16 25 h16 M16 33 h9"/></svg>
+<h4>拿去繳稅</h4>
+<p>不必拿千萬房子抵三百萬</p>
+</div>
+<div data-cue="u3" class="use">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15 h-6 a9 9 0 0 0 0 18 h6"/><path d="M28 15 h6 a9 9 0 0 1 0 18 h-6"/><path d="M17 24 h14" stroke-dasharray="3 4"/></svg>
+<h4>解開共同持有</h4>
+<p>要房給房，要錢給錢</p>
+<p class="use-plus">照著您的意思分配財產</p>
+</div>
+</div>
+
+<div data-seg="caveat" class="caveat"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 L22 20 H2 Z"/><path d="M12 10 v4.5"/><circle cx="12" cy="17.3" r=".9" fill="currentColor" stroke="none"/></svg>注意事項：當心「實質課稅原則」</b>不是每張保單都能不計入遺產。投保時點、保單結構會被個案認定，要個別確認。</div>
+</div>
+</section>
+
+<!-- ══ 槓桿 ══ -->
+<section class="lever">
+<div class="wrap">
+<div data-seg="lever" class="gate-head">
+<span class="gate-step">時 間</span>
+<div class="gate-boss">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 6 h22 M13 42 h22"/><path d="M16 6 v7 c0 5 8 8 8 11 s-8 6-8 11 v7"/><path d="M32 6 v7 c0 5-8 8-8 11 s8 6 8 11 v7"/><path d="M18.5 38 c0-3.4 2.6-4.8 5.5-4.8 s5.5 1.4 5.5 4.8 z" fill="currentColor" stroke="none" opacity=".85"/></svg>
+<span>越早越省</span>
+</div>
+<h2 class="gate-title">同樣的結果，成本差一半</h2>
+</div>
+<p data-seg="lever" class="gate-lead">假設您希望留給家人兩千萬，用來繳稅、撐住生活、把共同持有解開。</p>
+
+<div data-seg="lever" class="lever-bars" id="leverBars">
+<div data-cue="goal" class="lever-row goal">
+<div class="lever-cap"><span>希望留給家人的金額</span><b>2,000 萬</b></div>
+<div class="lever-track"><div class="lever-fill" data-w="100"></div></div>
+</div>
+<div data-cue="cost" class="lever-row cost">
+<div class="lever-cap"><span>越早規劃，實際投入的成本<em class="demo">示意</em></span><b>1,000 萬或更低</b></div>
+<div class="lever-track"><div class="lever-fill" data-w="50"></div></div>
+</div>
+</div>
+<p data-seg="lever" data-cue="end" class="big-line">越年輕開始，<em style="color:var(--brass)">槓桿越大</em></p>
+</div>
+</section>
+
+<!-- ══ 先用再傳 ══ -->
+<section class="reuse">
+<div class="wrap">
+<div data-seg="reuse" class="gate-head">
+<span class="gate-step">換 個 地 方 放</span>
+<div class="gate-boss">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 17 h28 l-7-7"/><path d="M40 31 H12 l7 7"/></svg>
+<span>先用，再傳</span>
+</div>
+<h2 class="gate-title">您花剩的，就是留給下一代的</h2>
+</div>
+
+<div data-seg="reuse" class="flow">
+<div data-cue="f1" class="flow-item">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="13" rx="14" ry="5.5"/><path d="M10 13 v10 c0 3 6.3 5.5 14 5.5 s14-2.5 14-5.5 V13"/><path d="M10 23 v10 c0 3 6.3 5.5 14 5.5 s14-2.5 14-5.5 V23"/></svg>
+<div class="fi-cap">原本</div>
+<div class="fi-name">一筆錢</div>
+</div>
+<div class="flow-arrow">→</div>
+<div data-cue="f2" class="flow-item good">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17 h28 l-7-7"/><path d="M40 31 H12 l7 7"/></svg>
+<div class="fi-cap">換個地方放</div>
+<div class="fi-name">一倍變數倍</div>
+</div>
+<div class="flow-arrow">→</div>
+<div data-cue="f3" class="flow-item">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="7"/><path d="M11 41 c0-9 6-14 13-14 s13 5 13 14"/></svg>
+<div class="fi-cap">您先</div>
+<div class="fi-name">自己用</div>
+</div>
+<div class="flow-arrow">→</div>
+<div data-cue="f4" class="flow-item good">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="6.5"/><circle cx="33" cy="19" r="5.5"/><path d="M6 40 c0-8 5-12 11-12 s11 4 11 12"/><path d="M27 40 c0-6.5 4-10 6-10 s9 3.5 9 10"/></svg>
+<div class="fi-cap">花剩的</div>
+<div class="fi-name">給下一代</div>
+</div>
+</div>
+
+<div data-seg="reuse" class="reuse-cards">
+<div data-cue="f2" class="reuse-card">
+<b>一倍 → 數倍</b>
+<p>把錢換個地方放，這筆錢從一倍變數倍，您花剩的再給他們。</p>
+</div>
+<div data-cue="card" class="reuse-card">
+<b>原定金額，照樣給到</b>
+<p>花剩的留給下一代，他們依然拿到您原本想給的金額。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="closing">
+<div class="wrap">
+<h2 data-seg="closing">您的資產怎麼安排，<br>決定它是資產還是負擔。</h2>
+<p data-seg="closing">如果今天資產全部暫時動不了，家人手邊還有多少可以立刻用的現金，撐得過多久？</p>
+<a class="btn" href="#" id="ctaBtn">討論與規劃</a>
+<p class="fine">本頁內容為觀念說明，非商品條款，也不構成稅務或法律意見。實際保障內容、給付項目與條件，依各保險公司公開說明文件及保險契約條款為準；遺產稅、房地合一稅與繼承相關規定，依主管機關公告及個案認定為準。文中金額為情境舉例，並非實際試算結果。</p>
+</div>
+</section>
+
+<div class="modal-overlay" id="modal-cta">
+<div class="modal-box">
+<button class="modal-close" data-close>✕</button>
+<h3>關閉頁面，與業務朋友討論詳情！</h3>
+</div>
+</div>
+
+<script src="voice/cues.js"></script>
+<script>
+/* 進度條 */
+const progress = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  progress.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+}, { passive:true });
+
+/* 進場動畫 */
+const targets = document.querySelectorAll('.hero-rule, .eyebrow, .hero-h, .hero-sub, .hero-art, .bridge-text, .flow, .gate-head, .gate-lead, .block, .pivot-text, .bypass, .solve-card, .use, .reuse-card, .lever-row, .closing h2, .closing p, .btn');
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.15 });
+targets.forEach(t => io.observe(t));
+
+document.querySelectorAll('.uses, .reuse-cards').forEach(g => {
+  [...g.children].forEach((c, i) => { c.style.transitionDelay = (i * 0.09) + 's'; });
+});
+
+/* 資產凍結 */
+const assetRow = document.getElementById('assetRow');
+const freezeStamp = document.getElementById('freezeStamp');
+if (assetRow) {
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (e.isIntersecting) {
+        setTimeout(() => assetRow.classList.add('frozen'), 520);
+        setTimeout(() => freezeStamp.classList.add('in'), 900);
+        obs.disconnect();
+      }
+    });
+  }, { threshold: 0.5 });
+  obs.observe(assetRow);
+}
+
+/* 房子價值下降 */
+const valueCut = document.getElementById('valueCut');
+if (valueCut) {
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (e.isIntersecting) {
+        setTimeout(() => valueCut.classList.add('cut'), 400);
+        obs.disconnect();
+      }
+    });
+  }, { threshold: 0.45 });
+  obs.observe(valueCut);
+}
+
+/* 房地合一稅橫條 */
+const taxBars = document.getElementById('taxBars');
+if (taxBars) {
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (e.isIntersecting) {
+        setTimeout(() => taxBars.classList.add('go'), 300);
+        obs.disconnect();
+      }
+    });
+  }, { threshold: 0.45 });
+  obs.observe(taxBars);
+}
+
+/* 長條圖填充 */
+const leverBars = document.getElementById('leverBars');
+if (leverBars) {
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (e.isIntersecting) {
+        [...leverBars.querySelectorAll('[data-w]')].forEach((bar, i) => {
+          setTimeout(() => { bar.style.width = bar.dataset.w + '%'; }, 300 + i * 320);
+        });
+        obs.disconnect();
+      }
+    });
+  }, { threshold: 0.45 });
+  obs.observe(leverBars);
+}
+
+/* ══ 小C 語音：點段落播放，講到哪、亮到哪 ══ */
+const VOICE = window.VOICE || {};
+const voiceBar = document.getElementById('voiceBar');
+const audio = new Audio();
+audio.preload = 'auto';
+let curSeg = null, raf = 0, fired = 0;
+
+const segEls = id => [...document.querySelectorAll(`[data-seg="${id}"]`)];
+// 只拿屬於這一段的標記元素（巢狀段落各管各的）
+const segCues = id => [...document.querySelectorAll('[data-cue]')]
+  .filter(el => el.closest('[data-seg]')?.dataset.seg === id);
+const leverFills = () => [...document.querySelectorAll('#leverBars .lever-fill')];
+
+// 各段專屬動畫：reset 讓畫面回到起點，其他鍵名對應講稿裡的 [[標記]]
+const fx = {
+  s1: {
+    reset() { assetRow.classList.remove('frozen'); freezeStamp.classList.remove('in'); },
+    freeze() { assetRow.classList.add('frozen'); setTimeout(() => freezeStamp.classList.add('in'), 350); },
+  },
+  s2: {
+    reset() { valueCut.classList.remove('cut'); },
+    cut() { valueCut.classList.add('cut'); },
+  },
+  s4: {
+    reset() { taxBars.classList.remove('go', 'v-sale', 'v-cost', 'v-gain'); },
+    sale() { taxBars.classList.add('v-sale'); },
+    cost() { taxBars.classList.add('v-cost'); },
+    gain() { taxBars.classList.add('v-gain'); },
+  },
+  lever: {
+    reset() { leverFills().forEach(f => { f.style.width = '0'; }); },
+    goal() { leverFills()[0].style.width = '100%'; },
+    cost() { leverFills()[1].style.width = '50%'; },
+  },
+};
+
+function stopVoice() {
+  if (!curSeg) return;
+  const id = curSeg, v = VOICE[id];
+  curSeg = null;
+  audio.pause();
+  cancelAnimationFrame(raf);
+  segEls(id).forEach(el => el.classList.remove('speaking'));
+  segCues(id).forEach(el => el.classList.remove('cue-pending', 'cue-now'));
+  // 中途停下時，把還沒跑到的動畫補完，畫面停在完整狀態
+  if (v && fx[id]) v.cues.slice(fired).forEach(c => fx[id][c.cue]?.());
+  voiceBar.classList.remove('on');
+  voiceBar.style.width = '0';
+}
+
+function playVoice(id) {
+  const v = VOICE[id];
+  if (!v) return;
+  const same = curSeg === id;
+  stopVoice();
+  if (same) return;            // 同一段再按一次 = 停止
+
+  curSeg = id;
+  fired = 0;
+  fx[id]?.reset?.();
+  segEls(id).forEach(el => el.classList.add('speaking'));
+  const cueEls = segCues(id);
+  const names = new Set(v.cues.map(c => c.cue));
+  cueEls.forEach(el => { if (names.has(el.dataset.cue)) el.classList.add('cue-pending'); });
+
+  audio.src = v.src;
+  audio.currentTime = 0;
+  audio.play().catch(stopVoice);
+  voiceBar.classList.add('on');
+
+  const tick = () => {
+    if (curSeg !== id) return;
+    const t = audio.currentTime;
+    while (fired < v.cues.length && t >= v.cues[fired].t) {
+      const c = v.cues[fired++];
+      cueEls.forEach(el => el.classList.remove('cue-now'));
+      cueEls.filter(el => el.dataset.cue === c.cue)
+        .forEach(el => { el.classList.remove('cue-pending'); el.classList.add('cue-now'); });
+      fx[id]?.[c.cue]?.();
+    }
+    voiceBar.style.width = (t / (audio.duration || v.dur) * 100) + '%';
+    raf = requestAnimationFrame(tick);
+  };
+  raf = requestAnimationFrame(tick);
+}
+
+audio.addEventListener('ended', stopVoice);
+document.addEventListener('click', e => {
+  if (e.target.closest('summary, a, button, .modal-overlay')) return;
+  const seg = e.target.closest('[data-seg]');
+  if (seg) playVoice(seg.dataset.seg);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') stopVoice(); });
+
+/* CTA */
+const ctaBtn = document.getElementById('ctaBtn');
+if (ctaBtn) {
+  ctaBtn.addEventListener('click', e => {
+    e.preventDefault();
+    if (typeof gtag === 'function') gtag('event', 'click_calculate', { page_title: document.title });
+    document.getElementById('modal-cta').classList.add('open');
+  });
+}
+document.querySelectorAll('.modal-overlay').forEach(ov => {
+  ov.addEventListener('click', e => { if (e.target === ov) ov.classList.remove('open'); });
+  ov.querySelector('[data-close]').addEventListener('click', () => ov.classList.remove('open'));
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.querySelectorAll('.modal-overlay.open').forEach(m => m.classList.remove('open'));
+});
+</script>
+</body>
+</html>
