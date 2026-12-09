@@ -179,52 +179,66 @@ window.VOICE = {
  },
  "solve": {
   "src": "voice/solve.mp3",
-  "dur": 33.28,
+  "dur": 31.6,
   "cues": [
    {
-    "t": 2.48,
-    "cue": "big"
+    "t": 0.0,
+    "cue": "box"
    },
    {
-    "t": 6.24,
-    "cue": "c1"
+    "t": 5.28,
+    "cue": "lock"
    },
    {
-    "t": 7.84,
-    "cue": "c2"
+    "t": 13.52,
+    "cue": "policy"
    },
    {
-    "t": 10.0,
-    "cue": "c3"
+    "t": 18.56,
+    "cue": "pay"
    },
    {
-    "t": 17.2,
+    "t": 22.56,
+    "cue": "back"
+   },
+   {
+    "t": 27.36,
+    "cue": "unlock"
+   }
+  ]
+ },
+ "law": {
+  "src": "voice/law.mp3",
+  "dur": 22.4,
+  "cues": [
+   {
+    "t": 4.96,
     "cue": "key"
    },
    {
-    "t": 20.56,
+    "t": 8.4,
     "cue": "yes"
    },
    {
-    "t": 25.36,
+    "t": 13.76,
     "cue": "no"
    }
   ]
  },
  "uses": {
   "src": "voice/uses.mp3",
-  "dur": 22.08,
+  "dur": 25.28,
   "cues": [
    {
-    "t": 2.96,
+    "t": 4.64,
     "cue": "u1"
    },
    {
-    "t": 8.72,
+    "t": 13.44,
     "cue": "u2"
    },
    {
-    "t": 14.16,
+    "t": 18.24,
     "cue": "u3"
    }
   ]
