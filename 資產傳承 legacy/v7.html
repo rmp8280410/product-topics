@@ -422,6 +422,9 @@ p.law-key b{color:var(--jade)}
   background:linear-gradient(90deg,var(--brass),var(--brass-light));opacity:0;transition:opacity .3s ease}
 .voice-bar.on{opacity:1}
 
+/* 無語音版（網址加 ?voice=off）：段落不再顯示可點的樣子 */
+.no-voice [data-seg]{cursor:auto;outline:none}
+
 /* ══ 保單繞過資產凍結：流程動畫 ══ */
 .solve-card h3{text-wrap:balance}
 .unlockflow{margin:8px 0 4px}
@@ -1053,6 +1056,9 @@ if (leverBars) {
 }
 
 /* ══ 小C 語音：點段落播放，講到哪、亮到哪 ══ */
+// 網址加 ?voice=off 就是無語音版，內容與有語音版共用同一份
+const VOICE_OFF = new URLSearchParams(location.search).get('voice') === 'off';
+if (VOICE_OFF) document.documentElement.classList.add('no-voice');
 const VOICE = window.VOICE || {};
 const voiceBar = document.getElementById('voiceBar');
 const audio = new Audio();
@@ -1149,6 +1155,7 @@ function playVoice(id) {
 
 audio.addEventListener('ended', stopVoice);
 document.addEventListener('click', e => {
+  if (VOICE_OFF) return;
   if (e.target.closest('summary, a, button, .modal-overlay')) return;
   const seg = e.target.closest('[data-seg]');
   if (seg) playVoice(seg.dataset.seg);
